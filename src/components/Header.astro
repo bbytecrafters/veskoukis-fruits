@@ -19,7 +19,7 @@ const currentPath = Astro.url.pathname;
     <nav class="hidden md:flex items-center gap-6 font-medium text-sm">
       <a href="/" class={`hover:text-amber-400 transition ${currentPath === '/' ? 'text-amber-400 font-bold' : 'text-emerald-100'}`}>Αρχική</a>
       <a href="/proionta" class={`hover:text-amber-400 transition ${currentPath === '/proionta' ? 'text-amber-400 font-bold' : 'text-emerald-100'}`}>Προϊόντα</a>
-      <a href="/ypiresies" class={`hover:text-amber-400 transition ${currentPath === '/yphresies' ? 'text-amber-400 font-bold' : 'text-emerald-100'}`}>Υπηρεσίες</a>
+      <a href="/ypiresies" class={`hover:text-amber-400 transition ${currentPath === '/ypiresies' ? 'text-amber-400 font-bold' : 'text-emerald-100'}`}>Υπηρεσίες</a>
       <a href="/epikoinonia" class={`hover:text-amber-400 transition ${currentPath === '/epikoinonia' ? 'text-amber-400 font-bold' : 'text-emerald-100'}`}>Επικοινωνία</a>
       
       <a href={`tel:${phone}`} class="bg-amber-400 text-emerald-950 font-black px-4 py-2 rounded-xl hover:bg-amber-300 transition shadow-sm hover:scale-105 transform">
@@ -52,11 +52,11 @@ const currentPath = Astro.url.pathname;
     <a href="/proionta" class={`block py-2.5 px-3 rounded-xl font-semibold transition ${currentPath === '/proionta' ? 'bg-emerald-800 text-amber-400' : 'text-slate-100 hover:bg-emerald-800 hover:text-amber-400'}`}>
       🍎 Προϊόντα
     </a>
-    <a href="/yperesies" class={`block py-2.5 px-3 rounded-xl font-semibold transition ${currentPath === '/yperesies' ? 'bg-emerald-800 text-amber-400' : 'text-slate-100 hover:bg-emerald-800 hover:text-amber-400'}`}>
-      🚚 Υπηρεσίες & Τροφοδοσία
+    <a href="/ypiresies" class={`block py-2.5 px-3 rounded-xl font-semibold transition ${currentPath === '/ypiresies' ? 'bg-emerald-800 text-amber-400' : 'text-slate-100 hover:bg-emerald-800 hover:text-amber-400'}`}>
+      🚚 Υπηρεσίες &amp; Τροφοδοσία
     </a>
     <a href="/epikoinonia" class={`block py-2.5 px-3 rounded-xl font-semibold transition ${currentPath === '/epikoinonia' ? 'bg-emerald-800 text-amber-400' : 'text-slate-100 hover:bg-emerald-800 hover:text-amber-400'}`}>
-      📍 Επικοινωνία & Χάρτης
+      📍 Επικοινωνία &amp; Χάρτης
     </a>
 
     <!-- Mobile Call Buttons -->
