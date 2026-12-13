@@ -1,0 +1,119 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const phone = "2623094030";
+const mobile = "6909435229";
+const address = "2ο χλμ Επαρχιακής Οδού Νεοχωρίου - Κυλλήνης, 270 53, Ηλεία";
+---
+
+<Layout title="Επικοινωνία | ΒΕΣΚΟΥΚΗΣ Fruits">
+
+  <!-- Header / Hero της Σελίδας -->
+  <div class="bg-gradient-to-r from-emerald-600 to-green-600 text-white py-12 text-center shadow-inner">
+    <h1 class="text-3xl md:text-5xl font-black">Επικοινωνία</h1>
+    <p class="mt-2 text-emerald-100 font-medium">Θα χαρούμε να σας εξυπηρετήσουμε</p>
+  </div>
+
+  <!-- Section Τοποθεσίας & Χάρτη -->
+  <section id="location" class="py-16 bg-white">
+    <div class="max-w-6xl mx-auto px-4">
+      
+      <div class="text-center mb-12">
+        <span class="bg-emerald-100 text-emerald-800 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
+          Πού Θα Μας Βρείτε
+        </span>
+        <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mt-3">
+          Επισκεφθείτε το Κατάστημά μας
+        </h2>
+        <p class="text-slate-600 mt-2">
+          Άνετη πρόσβαση και ιδιωτικός χώρος στάθμευσης για γρήγορη εξυπηρέτηση.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+        
+        <!-- Κάρτα Στοιχείων Επικοινωνίας & Διεύθυνσης -->
+        <div class="bg-slate-50 p-8 rounded-3xl border border-slate-200 shadow-sm space-y-6">
+          
+          <!-- Διεύθυνση -->
+          <div class="flex items-start gap-4">
+            <div class="bg-emerald-600 text-white p-3 rounded-2xl text-xl shrink-0">
+              📍
+            </div>
+            <div>
+              <h3 class="font-bold text-slate-900 text-lg">Διεύθυνση</h3>
+              <p class="text-slate-600 text-sm mt-1 leading-relaxed">
+                {address}
+              </p>
+            </div>
+          </div>
+
+          <!-- Τηλέφωνα -->
+          <div class="flex items-start gap-4">
+            <div class="bg-amber-400 text-slate-900 p-3 rounded-2xl text-xl shrink-0">
+              📞
+            </div>
+            <div>
+              <h3 class="font-bold text-slate-900 text-lg">Τηλέφωνα Επικοινωνίας</h3>
+              <p class="text-slate-600 text-sm mt-1">
+                <a href={`tel:${phone}`} class="hover:text-emerald-600 font-medium block">{phone}</a>
+                <a href={`tel:${mobile}`} class="hover:text-emerald-600 font-medium block">{mobile}</a>
+              </p>
+            </div>
+          </div>
+
+          <!-- Ωράριο -->
+          <div class="flex items-start gap-4">
+            <div class="bg-emerald-100 text-emerald-800 p-3 rounded-2xl text-xl shrink-0">
+              🕒
+            </div>
+            <div>
+              <h3 class="font-bold text-slate-900 text-lg">Ωράριο Λειτουργίας</h3>
+              <p class="text-slate-600 text-sm mt-1">
+                Δευτέρα - Σάββατο: 07:00 - 21:00<br />
+                Κυριακή: Ανοιχτά (Τροφοδοσία & Λιανική)
+              </p>
+            </div>
+          </div>
+
+          <!-- Κουμπί Οδηγιών Πλοήγησης (Google Maps GPS) -->
+          <div class="pt-2">
+            <a 
+              href="https://www.google.com/maps/search/?api=1&query=Εμπορια+Φρουτων+Λαχανικων+Βεσκουκης+Κυλληνη" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 px-6 rounded-2xl flex items-center justify-center gap-2 transition shadow-md hover:shadow-lg"
+            >
+              🧭 Οδηγίες Πλοήγησης (Google Maps)
+            </a>
+          </div>
+
+        </div>
+
+      <!-- Διαδραστικός Χάρτης με Σωστή Πινέζα -->
+            <div class="lg:col-span-2 h-[420px] rounded-3xl overflow-hidden border border-slate-200 shadow-sm relative">
+            <iframe 
+                class="w-full h-full border-0"
+                src="https://maps.google.com/maps?q=Εμπορια+Φρουτων+Λαχανικων+Βεσκουκης,+Κυλληνη&t=&z=15&ie=UTF8&iwloc=B&output=embed" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+            </div>
+
+      </div>
+    </div>
+  </section>
+
+</Layout>
+
+    <!-- Map
+    <div class="w-full h-96 rounded-2xl overflow-hidden shadow-md border border-stone-200">
+      <iframe 
+        class="w-full h-full border-0"
+        src="https://maps.google.com/maps?q=2623094030%20Kyllini&t=&z=14&ie=UTF8&iwloc=&output=embed" 
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </section> -->

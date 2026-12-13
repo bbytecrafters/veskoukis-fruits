@@ -1,0 +1,35 @@
+---
+import Layout from '../layouts/Layout.astro';
+const phone = "2623094030";
+---
+
+<Layout title="Υπηρεσίες & Τροφοδοσίες | ΒΕΣΚΟΥΚΗΣ Fruits">
+  <div class="bg-emerald-800 text-white py-12 text-center">
+    <h1 class="text-3xl md:text-5xl font-extrabold">Χονδρική &amp; Τροφοδοσία</h1>
+    <p class="mt-2 text-emerald-200">Εξυπηρέτηση Επαγγελματιών &amp; Σκαφών στην Κυλλήνη</p>
+  </div>
+
+  <section class="max-w-4xl mx-auto px-4 py-12 space-y-12">
+    <div class="bg-white p-8 rounded-2xl shadow-sm border border-stone-200">
+      <h2 class="text-2xl font-bold text-emerald-900 mb-4">Χονδρική &amp; Εστίαση</h2>
+      <p class="text-stone-700 leading-relaxed mb-4">
+        Αναλαμβάνουμε την πλήρη τροφοδοσία φρέσκων και συσκευασμένων φρούτων σε χώρους εστίασης, ξενοδοχεία και χώρους φιλοξενίας με σταθερή ποιότητα και συνέπεια.
+      </p>
+    </div>
+
+    <div class="bg-white p-8 rounded-2xl shadow-sm border border-stone-200">
+      <h2 class="text-2xl font-bold text-emerald-900 mb-4">Λιανική &amp; Παραγγελίες</h2>
+      <p class="text-stone-700 leading-relaxed mb-4">
+        Εξυπηρετούμε πελάτες λιανικής με επιλεγμένα φρούτα εποχής, φροντίδα στην επιλογή και άμεση εξυπηρέτηση.
+      </p>
+    </div>
+
+    <div class="text-center bg-amber-100 p-8 rounded-2xl border border-amber-200">
+      <h3 class="text-xl font-bold text-emerald-950 mb-2">Επικοινωνία για παραγγελίες</h3>
+      <p class="text-stone-700 mb-4">Καλέστε μας για διαθεσιμότητα, τιμές και προγραμματισμό παραδόσεων.</p>
+      <a href={`tel:${phone}`} class="inline-block bg-emerald-800 text-white font-bold px-6 py-3 rounded-xl hover:bg-emerald-900 transition">
+        Τηλέφωνο: {phone}
+      </a>
+    </div>
+  </section>
+</Layout>

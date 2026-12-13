@@ -1,0 +1,55 @@
+---
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/global.css';
+
+interface Props {
+	title: string;
+	description?: string;
+}
+
+const { title, description = "ΒΕΣΚΟΥΚΗΣ Fruits - Φρέσκα φρούτα και λαχανικά στην Κυλλήνη Ηλείας. Τηλ: 2623094030" } = Astro.props;
+---
+
+<!usr/bin/env html>
+<html lang="el">
+	<head>
+		<meta charset="UTF-8" />
+		<!-- SEO & Open Graph Tags -->
+        <meta name="description" content="Εμπορία Φρέσκων Φρούτων & Λαχανικών στην Κυλλήνη. Καθημερινή τροφοδοσία σκαφών, εστιατορίων και νοικοκυριών." />
+        <meta property="og:title" content="ΒΕΣΚΟΥΚΗΣ Fruits | Φρέσκα Φρούτα & Λαχανικά στην Κυλλήνη" />
+        <meta property="og:description" content="Ποιοτικά φρούτα και λαχανικά Ηλείας. Άμεση εξυπηρέτηση και τροφοδοσία στο λιμάνι Κυλλήνης." />
+        <meta property="og:image" content="https://www.veskoukis-fruits.gr/images/exterior.jpg" />
+        <meta property="og:type" content="website" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+        <script type="application/ld+json">
+            {
+            "@context": "https://schema.org",
+            "@type": "GroceryStore",
+            "name": "ΒΕΣΚΟΥΚΗΣ Fruits",
+            "image": "https://www.veskoukis-fruits.gr/images/exterior.jpg",
+            "telephone": ["2623094030", "6909435229"],
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "2ο χλμ Επαρχιακής Οδού Νεοχωρίου - Κυλλήνης",
+                "addressLocality": "Κυλλήνη",
+                "postalCode": "27053",
+                "addressCountry": "GR"
+            },
+            "openingHours": "Mo-Sa 07:00-21:00"
+            }
+    </script>
+		<title>{title}</title>
+	</head>
+	<body class="bg-stone-50 text-stone-800 flex flex-col min-h-screen">
+		<Header />
+		<main class="flex-grow">
+			<slot />
+		</main>
+		<Footer />
+
+        
+	</body>
+</html>

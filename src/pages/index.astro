@@ -1,0 +1,148 @@
+---
+import Layout from '../layouts/Layout.astro';
+const phone = "2623094030";
+---
+
+<Layout title="ΒΕΣΚΟΥΚΗΣ Fruits | Φρέσκα Φρούτα & Λαχανικά στην Κυλλήνη">
+
+
+<!-- 1. Hero Section με Automatic Slideshow & Σκούρο Overlay -->
+<section class="relative text-white py-24 md:py-32 px-4 text-center overflow-hidden bg-slate-900">
+  
+  <!-- Slideshow Background Images -->
+  <div class="absolute inset-0 z-0">
+    <!-- Image 1 -->
+    <div class="hero-slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000 opacity-100" style="background-image: url('/images/exterior.jpg');"></div>
+    <!-- Image 2 -->
+    <div class="hero-slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000 opacity-0" style="background-image: url('/images/interior.jpg');"></div>
+    <!-- Image 3 -->
+    <div class="hero-slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000 opacity-0" style="background-image: url('/images/fruits-display.jpg');"></div>
+    <!-- Image 4 -->
+    <div class="hero-slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000 opacity-0" style="background-image: url('/images/melons.jpg');"></div>
+
+    <!-- Σκούρο overlay για να ξεχωρίζουν τα γράμματα χωρίς πράσινη «μουτζούρα» -->
+    <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-slate-900/80"></div>
+  </div>
+
+  <!-- Hero Content -->
+  <div class="max-w-4xl mx-auto relative z-10">
+    <span class="bg-amber-400 text-slate-950 text-xs font-black px-4 py-1.5 rounded-full uppercase tracking-wider shadow-md inline-block mb-4">
+      Ποιότητα & Αγνά Υλικά
+    </span>
+    <h1 class="text-4xl md:text-6xl font-black mb-6 leading-tight drop-shadow-lg">
+      Φρέσκα Φρούτα & Λαχανικά στην Κυλλήνη
+    </h1>
+    <p class="text-lg md:text-xl text-slate-100 mb-8 max-w-2xl mx-auto font-medium drop-shadow-sm">
+      Καθημερινή τροφοδοσία με εκλεκτά προϊόντα της Ηλειακής γης και εγχώριων παραγωγών για το σπίτι, το σκάφος ή την επιχείρησή σας.
+    </p>
+    <div class="flex flex-col sm:flex-row justify-center gap-4">
+      <a href={`tel:${phone}`} class="bg-amber-400 text-slate-950 font-black px-8 py-4 rounded-2xl text-lg hover:bg-amber-300 transition-all shadow-xl hover:scale-105 transform">
+        📞 Άμεση Κλήση: {phone}
+      </a>
+      <a href="#gallery" class="bg-white/20 backdrop-blur-md text-white font-bold px-8 py-4 rounded-2xl text-lg hover:bg-white/30 transition border border-white/40 shadow-lg">
+        Δείτε το Κατάστημα
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Lightweight Script για αυτόματη εναλλαγή εικόνων -->
+<script>
+  let currentSlide = 0;
+  const slides = document.querySelectorAll('.hero-slide');
+  
+  if (slides.length > 0) {
+    setInterval(() => {
+      slides[currentSlide].classList.remove('opacity-100');
+      slides[currentSlide].classList.add('opacity-0');
+
+      currentSlide = (currentSlide + 1) % slides.length;
+
+      slides[currentSlide].classList.remove('opacity-0');
+      slides[currentSlide].classList.add('opacity-100');
+    }, 4000); // Αλλαγή εικόνας κάθε 4 δευτερόλεπτα
+  }
+</script>
+
+
+
+
+  <!-- Πλεονεκτήματα -->
+  <section class="max-w-6xl mx-auto px-4 py-16">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="bg-white p-8 rounded-3xl shadow-sm border border-emerald-100 hover:shadow-md transition">
+        <div class="text-5xl mb-4">🍓</div>
+        <h3 class="text-xl font-bold text-slate-800 mb-2">Ντόπια Παραγωγή</h3>
+        <p class="text-slate-600 text-sm">Άμεση συνεργασία με τοπικούς παραγωγούς Ηλείας για εγγυημένη φρεσκάδα.</p>
+      </div>
+      <div class="bg-white p-8 rounded-3xl shadow-sm border border-emerald-100 hover:shadow-md transition">
+        <div class="text-5xl mb-4">🚛</div>
+        <h3 class="text-xl font-bold text-slate-800 mb-2">Τροφοδοσία Σκαφών & Εστίασης</h3>
+        <p class="text-slate-600 text-sm">Άμεση παράδοση στο λιμάνι Κυλλήνης, σε σκάφη, ξενοδοχεία και χώρους εστίασης.</p>
+      </div>
+      <div class="bg-white p-8 rounded-3xl shadow-sm border border-emerald-100 hover:shadow-md transition">
+        <div class="text-5xl mb-4">🥇</div>
+        <h3 class="text-xl font-bold text-slate-800 mb-2">Αυστηρή Διαλογή</h3>
+        <p class="text-slate-600 text-sm">Επιλέγουμε μόνο τα καλύτερα φρούτα, λαχανικά και τοπικά προϊόντα καθημερινά.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Photo Gallery (Φωτογραφίες Καταστήματος) -->
+  <section id="gallery" class="bg-slate-50 py-16 px-4 border-t border-slate-200">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-extrabold text-slate-900">Το Κατάστημα & τα Προϊόντα μας</h2>
+        <p class="text-slate-600 mt-2">Ρίξτε μια ματιά στο χώρο μας και στην καθημερινή ποικιλία φρέσκων προϊόντων.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Εικόνα 1: Εσωτερικό -->
+        <div class="overflow-hidden rounded-2xl shadow-md bg-white border border-slate-100 group">
+          <img src="/images/interior.jpg" alt="Εσωτερικό καταστήματος Βεσκούκης" class="w-full h-64 object-cover group-hover:scale-105 transition duration-300" />
+          <div class="p-4">
+            <h4 class="font-bold text-slate-800">Πλούσια Ποικιλία</h4>
+            <p class="text-xs text-slate-500">Καθημερινά φρέσκα φρούτα & λαχανικά στους πάγκους μας</p>
+          </div>
+        </div>
+
+        <!-- Εικόνα 2: Φρούτα -->
+        <div class="overflow-hidden rounded-2xl shadow-md bg-white border border-slate-100 group">
+          <img src="/images/fruits-display.jpg" alt="Φρέσκα Φρούτα" class="w-full h-64 object-cover group-hover:scale-105 transition duration-300" />
+          <div class="p-4">
+            <h4 class="font-bold text-slate-800">Εκλεκτή Διαλογή</h4>
+            <p class="text-xs text-slate-500">Εσπεριδοειδή, αβοκάντο, μήλα και φράουλες</p>
+          </div>
+        </div>
+
+        <!-- Εικόνα 3: Πεπόνια -->
+        <div class="overflow-hidden rounded-2xl shadow-md bg-white border border-slate-100 group">
+          <img src="/images/melons.jpg" alt="Φρέσκα Πεπόνια" class="w-full h-64 object-cover group-hover:scale-105 transition duration-300" />
+          <div class="p-4">
+            <h4 class="font-bold text-slate-800">Ντόπια Πεπόνια</h4>
+            <p class="text-xs text-slate-500">Απευθείας από τους παραγωγούς της Ηλείας</p>
+          </div>
+        </div>
+
+        <!-- Εικόνα 4: Πρόσοψη -->
+        <div class="overflow-hidden rounded-2xl shadow-md bg-white border border-slate-100 group">
+          <img src="/images/exterior.jpg" alt="Εξωτερική Όψη Καταστήματος" class="w-full h-64 object-cover group-hover:scale-105 transition duration-300" />
+          <div class="p-4">
+            <h4 class="font-bold text-slate-800">Εύκολη Πρόσβαση & Parking</h4>
+            <p class="text-xs text-slate-500">Άνετος χώρος στάθμευσης για γρήγορες αγορές</p>
+          </div>
+        </div>
+
+        <!-- Εικόνα 5: Μπαχαρικά & Προϊόντα -->
+        <div class="overflow-hidden rounded-2xl shadow-md bg-white border border-slate-100 group">
+          <img src="/images/spices.jpg" alt="Μπαχαρικά και Σάλτσες" class="w-full h-64 object-cover group-hover:scale-105 transition duration-300" />
+          <div class="p-4">
+            <h4 class="font-bold text-slate-800">Μπαχαρικά & Τυποποιημένα</h4>
+            <p class="text-xs text-slate-500">Μεγάλη ποικιλία σε βότανα, μπαχαρικά και σάλτσες</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</Layout>

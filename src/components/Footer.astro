@@ -1,0 +1,53 @@
+---
+const phone = "2623094030";
+const mobile = "6909435229";
+---
+
+<footer class="bg-emerald-950 text-white pt-12 pb-8 border-t border-emerald-900">
+  <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+    
+    <!-- Στήλη 1: Brand / Περιγραφή -->
+    <div>
+      <h3 class="text-xl font-black text-amber-400 mb-3">ΒΕΣΚΟΥΚΗΣ Fruits</h3>
+      <p class="text-emerald-200 text-sm leading-relaxed">
+        Εμπορία φρέσκων φρούτων και λαχανικών στην Κυλλήνη. Καθημερινή τροφοδοσία σκαφών, επιχειρήσεων εστίασης και νοικοκυριών.
+      </p>
+    </div>
+
+    <!-- Στήλη 2: Γρήγοροι Σύνδεσμοι -->
+    <div>
+      <h4 class="text-base font-bold text-white mb-3">Γρήγορη Πλοήγηση</h4>
+      <ul class="space-y-2 text-sm text-emerald-200">
+        <li><a href="/" class="hover:text-amber-400 transition">Αρχική</a></li>
+        <li><a href="/proionta" class="hover:text-amber-400 transition">Προϊόντα</a></li>
+        <li><a href="/yperesies" class="hover:text-amber-400 transition">Υπηρεσίες / Τροφοδοσία</a></li>
+        <li><a href="/epikoinonia" class="hover:text-amber-400 transition">Επικοινωνία</a></li>
+      </ul>
+    </div>
+
+    <!-- Στήλη 3: Στοιχεία Επικοινωνίας (με Σταθερό & Κινητό) -->
+    <div>
+      <h4 class="text-base font-bold text-white mb-3">Επικοινωνία</h4>
+      <ul class="space-y-2 text-sm text-emerald-200">
+        <li class="flex items-center gap-2">
+          <span>📍</span>
+          <span>2ο χλμ Νεοχωρίου - Κυλλήνης, 270 53</span>
+        </li>
+        <li class="flex items-center gap-2">
+          <span>📞</span>
+          <a href={`tel:${phone}`} class="hover:text-amber-400 transition font-semibold">Σταθερό: {phone}</a>
+        </li>
+        <li class="flex items-center gap-2">
+          <span>📱</span>
+          <a href={`tel:${mobile}`} class="hover:text-amber-400 font-bold text-amber-300 transition">Κινητό: {mobile}</a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Copyright -->
+  <div class="max-w-6xl mx-auto px-4 pt-6 border-t border-emerald-900/60 text-center text-xs text-emerald-400">
+    © {new Date().getFullYear()} ΒΕΣΚΟΥΚΗΣ Fruits. Όλα τα δικαιώματα διατηρούνται.
+  </div>
+</footer>

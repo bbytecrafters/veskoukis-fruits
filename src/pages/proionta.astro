@@ -1,0 +1,49 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const categories = [
+  {
+    title: "Φρούτα Εποχής",
+    icon: "🍎",
+    items: ["Φράουλες Ηλείας", "Καρπούζια & Πεπόνια", "Εσπεριδοειδή (Πορτοκάλια, Λεμόνια)", "Στάφυλα & Σύκα", "Ροδάκινα & Βερίκοκα"]
+  },
+  {
+    title: "Φρέσκα Λαχανικά",
+    icon: "🥦",
+    items: ["Ντομάτες & Πατάτες", "Σαλάτες & Μαρούλια", "Αγγούρια & Πιπεριές", "Κολοκυθάκια & Μελιτζάνες", "Φρέσκα Μυρωδικά"]
+  },
+  {
+    title: "Τοπικά & Παραδοσιακά",
+    icon: "🍯",
+    items: ["Εξαιρετικό Παρθένο Ελαιόλαδο", "Ντόπιο Μέλι", "Ελιές", "Όσπρια Ελληνικά"]
+  }
+];
+---
+
+<Layout title="Προϊόντα | ΒΕΣΚΟΥΚΗΣ Fruits" description="Ανακαλύψτε τη γκάμα φρέσκων φρούτων, λαχανικών και παραδοσιακών προϊόντων που διαθέτουμε.">
+  <div class="bg-emerald-800 text-white py-12 text-center">
+    <h1 class="text-3xl md:text-5xl font-extrabold">Τα Προϊόντα Μας</h1>
+    <p class="mt-2 text-emerald-200">Φρεσκάδα και ποιότητα κάθε μέρα</p>
+  </div>
+
+  <section class="max-w-6xl mx-auto px-4 py-16 grid grid-cols-1 md:grid-cols-3 gap-8">
+    {categories.map((cat) => (
+      <div class="bg-white rounded-2xl p-6 shadow-sm border border-stone-200 flex flex-col justify-between">
+        <div>
+          <div class="text-4xl mb-3">{cat.icon}</div>
+          <h2 class="text-2xl font-bold text-emerald-950 mb-4">{cat.title}</h2>
+          <ul class="space-y-2 mb-6">
+            {cat.items.map((item) => (
+              <li class="flex items-center gap-2 text-stone-700 text-sm">
+                <span class="text-emerald-600 font-bold">•</span> {item}
+              </li>
+            ))}
+          </ul>
+        </div>
+        <a href="/epikoinonia" class="block text-center bg-emerald-100 text-emerald-900 font-semibold py-2 rounded-lg hover:bg-emerald-200 transition text-sm">
+          Εκδηλώστε Ενδιαφέρον
+        </a>
+      </div>
+    ))}
+  </section>
+</Layout>
